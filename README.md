@@ -1,2 +1,2 @@
 # assemble-privacy
-Privacy policy for the Assemble app
+Privacy policy for the Samopinio app
